@@ -1,3 +1,5 @@
+export {};
+
 // 1. Anotaciones de tipo
 console.log("1. Anotaciones de tipo");
 
