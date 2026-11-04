@@ -206,6 +206,7 @@ function mostrarMensaje(mensaje: string): void {
 function siempreFalla(): never {
   throw new Error("Se ha producido un error");
 }
+void siempreFalla;
 
 mostrarMensaje("Fin de los ejemplos");
 

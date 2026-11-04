@@ -372,7 +372,7 @@ const ratonInventario = inventario.agregar({
   stock: 15
 });
 
-const monitorInventario = inventario.agregar({
+inventario.agregar({
   nombre: "Monitor",
   precio: 200,
   stock: 5

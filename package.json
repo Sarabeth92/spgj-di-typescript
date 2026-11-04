@@ -4,14 +4,17 @@
   "description": "",
   "type": "module",
   "main": "index.js",
-  "scripts": {
-    "build": "tsc",
-    "watch": "tsc --watch"
-  },
+ "scripts": {
+  "build": "npm run check && tsc",
+  "watch": "tsc --watch",
+  "check": "tsc --noEmit"
+},
+
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@types/node": "^26.6.6",
     "typescript": "^7.0.2"
   }
 }

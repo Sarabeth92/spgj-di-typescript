@@ -138,7 +138,7 @@ console.log("10. never");
 function fallar(mensaje: string): never {
   throw new Error(mensaje);
 }
-
+void fallar;
 // fallar("Ha ocurrido un error"); // Provocaría una excepción.
 
 

@@ -78,6 +78,7 @@ function mostrar(mensaje: string): void {
 function abortar(motivo: string): never {
   throw new Error(motivo);
 }
+void abortar;
 
 mostrar("Hola TypeScript");
 
@@ -100,7 +101,9 @@ console.log("Ejercicio 6: ");
 
 const a = [1, 2, 3];          // number[]
 const b = [1, "dos"];         // (string | number)[]
-const c = [];                 // any[]
+const c: any[] = []; // any[]. En el caso de c, he indicado explícitamente any[] 
+                     // para evitar errores con la configuración estricta del proyecto.
+void c; 
 const d = { x: 1, y: "dos" }; // { x: number; y: string }
 const e = null;               // null
 let f = null;                 // Tipo inicial null; puede cambiar según el flujo.
